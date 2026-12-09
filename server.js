@@ -5052,9 +5052,11 @@ async function test() {
 function checkUserAccounts() {
   var userDB = mk.readJSON("./userdb/users.json");
   var peopleDB = mk.readJSON("./userdb/people.json");
+  const IGNORED_CLASSES = ['n', 'absolwent']
 
   for (let userID in userDB) {
     let user = userDB[userID]
+    if (IGNORED_CLASSES.includes(user.class)) continue;
     let fullName = `${user.firstname} ${user.lastname}`
     if (peopleDB[user.class] == undefined || !peopleDB[user.class].list.includes(fullName)) {
       console.log(`${fullName} nie znajduje się na liście klasy ${user.class}`)
