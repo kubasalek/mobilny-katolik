@@ -5052,7 +5052,7 @@ async function test() {
 function checkUserAccounts() {
   var userDB = mk.readJSON("./userdb/users.json");
   var peopleDB = mk.readJSON("./userdb/people.json");
-  const IGNORED_CLASSES = ['n', 'absolwent']
+  const IGNORED_CLASSES = ['n', 'absolwent', 'n/d']
 
   for (let userID in userDB) {
     let user = userDB[userID]
