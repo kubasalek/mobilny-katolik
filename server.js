@@ -5054,11 +5054,11 @@ function checkUserAccounts() {
   var peopleDB = mk.readJSON("./userdb/people.json");
 
   for (let userID in userDB) {
-    let user = userDB[userID]
+    /*let user = userDB[userID]
     let fullName = `${user.firstName} ${user.lastName}`
     if (!peopleDB[user.class].list.includes(fullName)) {
       console.log(`${fullName} nie znajduje się na liście klasy ${user.class}`)
-    }
+    }*/
   }
 
 }
