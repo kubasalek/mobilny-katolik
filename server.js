@@ -5047,3 +5047,16 @@ async function test() {
 }
 
 //test();
+
+
+function checkUserAccounts() {
+  var userDB = mk.readJSON("./userdb/users.json");
+  var peopleDB = mk.readJSON("./userdb/people.json");
+
+  for (let user in userDB) {
+    console.log(user);
+  }
+
+}
+
+checkUserAccounts();
