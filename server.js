@@ -5057,7 +5057,7 @@ function checkUserAccounts() {
   for (let userID in userDB) {
     let user = userDB[userID]
     if (IGNORED_CLASSES.includes(user.class)) continue;
-    let fullName = `${user.firstname} ${user.lastname}`
+    let fullName = `${user.lastname} ${user.firstname}`
     if (peopleDB[user.class] == undefined || !peopleDB[user.class].list.includes(fullName)) {
       console.log(`${fullName} nie znajduje się na liście klasy ${user.class}`)
     }
