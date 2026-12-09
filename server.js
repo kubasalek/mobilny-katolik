@@ -4302,6 +4302,7 @@ async function inactiveAccounts() {
 
   // DODANO 'let' przed user
   for (let user in userDB) {
+    if (userDB[user].access >= 5) continue;
     var activityDiff = timestamp - userDB[user].lastactivity;
     
     if (userDB[user].lastactivity <= accDelete && userDB[user].indeletion == true) {
